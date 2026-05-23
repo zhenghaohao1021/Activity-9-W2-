@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quote of the Day</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            transition: background 0.5s ease;
+        }
+        .container {
+            text-align: center;
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            max-width: 600px;
+        }
+        h1 {
+            color: #667eea;
+            margin-bottom: 2rem;
+        }
+        #quote {
+            font-size: 1.2rem;
+            font-style: italic;
+            color: #333;
+            margin: 2rem 0;
+        }
+        #next-quote {
+            display: inline-block;
+            margin-top: 0.5rem;
+            padding: 0.75rem 1.25rem;
+            border: none;
+            border-radius: 35px;
+            background: #667eea;
+            color: white;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background 0.2s ease;
+        }
+        #next-quote:hover {
+            background: #5a6ed7;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Quote of the Day</h1>
+        <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.9.14/dist/dotlottie-wc.js" type="module"></script>
+        <dotlottie-wc id="animation" src="https://lottie.host/c3262fa7-1b44-4383-94f2-dca91e3f4fe4/UHjNcnb4xb.json" style="width: 300px; height: 300px; display: block; margin: auto;" autoplay loop></dotlottie-wc>
+        <div id="quote">Loading...</div>
+        <button id="next-quote">Next Quote</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

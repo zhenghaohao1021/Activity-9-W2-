@@ -1,0 +1,15 @@
+{
+  "name": "project-02-quote-of-the-day",
+  "version": "1.0.0",
+  "description": "W2 Project 02: Quote of the Day - Build an inspirational quote website with animations",
+  "main": "index.html",
+  "scripts": {
+    "start": "servor --reload"
+  },
+  "keywords": ["javascript", "dom", "objects", "api", "lottie", "animations", "web-development"],
+  "author": "Telebort Engineering",
+  "license": "MIT",
+  "dependencies": {
+    "servor": "^4.0.2"
+  }
+}
